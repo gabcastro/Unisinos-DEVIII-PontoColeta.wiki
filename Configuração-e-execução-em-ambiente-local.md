@@ -1,5 +1,3 @@
-# Configuração e execução em ambiente local
-
 Como o projeto foi criado em .NET Core, a necessidade de uso do Visual Studio não é obrigatória. Tendo o VSCode já basta para realizar os passos seguintes.
 
 Para poder executar a aplicação será necessário primeiro criar as entidade no banco de dados. Para isso, basta executar os seguintes comandos:
