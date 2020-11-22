@@ -10,6 +10,7 @@ Para isso, ao acessar o portal da Azure, procure pelo serviço `Resource Groups`
 
 ** A região você deve escolher conforme for mais adequada para você.
 
+![Resource group](https://raw.githubusercontent.com/gabcastro/Unisinos-DEVIII-PontoColeta/master/Docs/img/config.azure/Screenshot_229.png)
 
 ### 2. Criação do SQL Database e Server
 
@@ -21,9 +22,11 @@ O Banco de Dados SQL do Azure, que faz parte da família do SQL do Azure, é o s
 
 Para criar um novo banco, procure por `SQL Database` no portal. Dentre as principais configurações, na aba _Basic_ selecione o Resource Group criado anteriormente e crie um novo _Server_ dentro desse grupo de recurosos. 
 
+![Config Server](https://raw.githubusercontent.com/gabcastro/Unisinos-DEVIII-PontoColeta/master/Docs/img/config.azure/Screenshot_230.png)
+
 - Configure o Compute + storage conforme as necessidade (nesse caso a configuração mais básica já é suficiente)
 
-Em _Networking_ escolha inicialmente a opção No access para o método de conexão.
+Em _Networking_ escolha inicialmente a opção **No access** para o método de conexão.
 
 ### 3. Criação do App Service ###
 
@@ -44,3 +47,8 @@ A criação aqui também segue passos parecidos com os anteriores. Em suma:
 
 Abaixo é mostrado as configurações importantes a serem mexidas.
 
+![3.2.1](https://raw.githubusercontent.com/gabcastro/Unisinos-DEVIII-PontoColeta/master/Docs/img/config.azure/Screenshot_231.png)
+
+![3.2.2](https://raw.githubusercontent.com/gabcastro/Unisinos-DEVIII-PontoColeta/master/Docs/img/config.azure/Screenshot_232.png)
+
+![3.2.3](https://raw.githubusercontent.com/gabcastro/Unisinos-DEVIII-PontoColeta/master/Docs/img/config.azure/Screenshot_233.png)
